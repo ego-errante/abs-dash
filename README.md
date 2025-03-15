@@ -18,3 +18,10 @@ npm install
 # or
 yarn install
 ```
+
+## Usage
+
+```bash
+npm start
+# Navigate to http://localhost:3000
+```
