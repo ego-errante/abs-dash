@@ -36,3 +36,10 @@ npm start
 ## License
 
 MIT License - see LICENSE file for details.
+
+## Dependencies
+
+- React 18+
+- TypeScript
+- Node.js 16+
+- Modern web browser
