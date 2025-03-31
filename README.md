@@ -43,3 +43,12 @@ MIT License - see LICENSE file for details.
 - TypeScript
 - Node.js 16+
 - Modern web browser
+
+## Development Setup
+
+```bash
+git clone <repository-url>
+cd abs-dash
+npm install
+npm run dev
+```
