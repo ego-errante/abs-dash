@@ -52,3 +52,10 @@ cd abs-dash
 npm install
 npm run dev
 ```
+
+## API Documentation
+
+### Endpoints
+
+- `GET /api/data` - Retrieve dashboard data
+- `POST /api/update` - Update dashboard configuration
