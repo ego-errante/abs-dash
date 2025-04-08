@@ -59,3 +59,10 @@ npm run dev
 
 - `GET /api/data` - Retrieve dashboard data
 - `POST /api/update` - Update dashboard configuration
+
+## Testing
+
+```bash
+npm test
+npm run test:coverage
+```
