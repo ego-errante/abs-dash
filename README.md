@@ -66,3 +66,12 @@ npm run dev
 npm test
 npm run test:coverage
 ```
+
+## Deployment
+
+```bash
+npm run build
+npm run deploy
+```
+
+Supports deployment to Vercel, Netlify, and other platforms.
